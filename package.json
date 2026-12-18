@@ -1,0 +1,31 @@
+{
+  "name": "matiks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsx --test src/core/puzzles.test.ts src/core/game.test.ts",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "rules": "esbuild src/bridge.ts --bundle --target=es2019 --global-name=Rules --outfile=server/rules.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "lucide-react": "^1.94.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "ws": "^8.23.3"
+  },
+  "type": "module"
+}

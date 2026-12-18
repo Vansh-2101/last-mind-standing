@@ -1,0 +1,9 @@
+node_modules/
+.tools/
+dist/
+*.exe
+server/rules.js
+*.log
+
+*.zip
+LastMindStanding.html

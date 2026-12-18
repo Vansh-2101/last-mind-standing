@@ -1,0 +1,7 @@
+.tools
+.git
+dist
+node_modules
+docs
+server/rules.js
+*.log
