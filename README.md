@@ -1,6 +1,6 @@
 # Last Mind Standing
 
-[Play the live demo](https://dist-lac-rho-54.vercel.app) · [GitHub repository](https://github.com/Vansh-2101/last-mind-standing) · [Render health check](https://last-mind-standing.onrender.com/health)
+[Play the live demo](https://dist-lac-rho-54.vercel.app) · [Watch the 60-second walkthrough](https://dist-lac-rho-54.vercel.app/demo.mp4) · [GitHub repository](https://github.com/Vansh-2101/last-mind-standing) · [Render health check](https://last-mind-standing.onrender.com/health)
 
 Choose **Online** to play over `wss://last-mind-standing.onrender.com/play`. To join together, open the demo in separate browser profiles and enter during the same ten-second lobby. In a production smoke test, two browser clients joined one lobby, saw the same puzzle, locked different answers and received the same correct answer at the deadline.
 
