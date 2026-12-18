@@ -67,7 +67,7 @@ The active window lasts 27 seconds. Waiting for the cutoff dominates the second 
 
 ## Deploy
 
-The current Vercel deployment was published from the built `dist` directory via CLI. Its GitHub integration is pending, so a push alone will not redeploy the client. Build with `VITE_WS_URL=wss://last-mind-standing.onrender.com/play`, then run `vercel deploy --prod --cwd dist` from the workspace linked to the Vercel project.
+The Vercel project is connected to this GitHub repository. Pushes to `main` trigger production builds from the repository root using the Vite preset. The production build uses `VITE_WS_URL=wss://last-mind-standing.onrender.com/play`.
 
 The Render web service builds the root Dockerfile and uses `/health` as its health check. Set `CLIENT_ORIGIN` to the exact HTTPS client origin without a trailing slash if the demo domain changes. The free service can sleep. Open the health check before a demo.
 
