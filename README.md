@@ -1,8 +1,8 @@
 # Last Mind Standing
 
-[GitHub repository](https://github.com/Vansh-2101/last-mind-standing) · [Render health check](https://last-mind-standing.onrender.com/health)
+[Play the live demo](https://dist-lac-rho-54.vercel.app) · [GitHub repository](https://github.com/Vansh-2101/last-mind-standing) · [Render health check](https://last-mind-standing.onrender.com/health)
 
-The deployed WebSocket endpoint is `wss://last-mind-standing.onrender.com/play`. A two-client smoke test received both answer acknowledgments and the first round results. The Vercel client deployment is pending.
+Choose **Online** to play over `wss://last-mind-standing.onrender.com/play`. To join together, open the demo in separate browser profiles and enter during the same ten-second lobby. In a production smoke test, two browser clients joined one lobby, saw the same puzzle, locked different answers and received the same correct answer at the deadline.
 
 A daily knockout game for 100 seats. Solve arithmetic, complete a sequence, reason about truth-tellers and remember a disappearing number. Everyone sees the same question. After elimination you can follow the field to the last player.
 
@@ -67,7 +67,9 @@ The active window lasts 27 seconds. Waiting for the cutoff dominates the second 
 
 ## Deploy
 
-Import the repo into Vercel as Vite with build command `npm run build` and output `dist`. For online play deploy the root Dockerfile as a Render web service, set CLIENT_ORIGIN to the exact HTTPS client origin without trailing slash, and use /health. Set VITE_WS_URL to the service's wss URL ending in /play and rebuild the client. Free services can sleep. Open /health before a demo.
+The current Vercel deployment was published from the built `dist` directory via CLI. Its GitHub integration is pending, so a push alone will not redeploy the client. Build with `VITE_WS_URL=wss://last-mind-standing.onrender.com/play`, then run `vercel deploy --prod --cwd dist` from the workspace linked to the Vercel project.
+
+The Render web service builds the root Dockerfile and uses `/health` as its health check. Set `CLIENT_ORIGIN` to the exact HTTPS client origin without a trailing slash if the demo domain changes. The free service can sleep. Open the health check before a demo.
 
 On GKE, keep a match on a single pod. Add a matchmaking gateway with a Redis directory mapping lobby IDs to owners, route reconnects to that owner, scale on active seats and tick delay, and drain pods between games. Persist results with a unique match/player key before applying ratings. Today one process owns one arena and an in-memory ratings map. Restarts lose online state. There is no account service, distributed recovery or cross-match global leaderboard.
 

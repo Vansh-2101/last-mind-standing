@@ -4,7 +4,7 @@ Hi Mohan,
 
 I’m Vansh, applying for the Software Engineering Intern role at Matiks. I built Last Mind Standing, a 100-player puzzle knockout with a React client and a Go WebSocket server.
 
-[Play the demo](PUBLIC_DEMO_URL) · [Read the code](https://github.com/Vansh-2101/last-mind-standing)
+[Play the demo](https://dist-lac-rho-54.vercel.app) · [Read the code](https://github.com/Vansh-2101/last-mind-standing)
 
 One design decision came from the elimination math. Cutting 20% each round leaves about 17 players after eight rounds. I kept the opening cuts gentle, then tightened them to reach a five-player final.
 
@@ -14,4 +14,4 @@ Vansh
 
 ---
 
-Draft only. Add the live Vercel demo URL after deployment. The code link points to the public repository.
+Draft only.
