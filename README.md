@@ -1,5 +1,7 @@
 # Last Mind Standing
 
+[GitHub repository](https://github.com/Vansh-2101/last-mind-standing) (private)
+
 A daily knockout game for 100 seats. Solve arithmetic, complete a sequence, reason about truth-tellers and remember a disappearing number. Everyone sees the same question. After elimination you can follow the field to the last player.
 
 <img src="docs/lobby.png" width="230" alt="Daily lobby"> <img src="docs/round.png" width="230" alt="Arithmetic"> <img src="docs/watch.png" width="230" alt="Live spectator">
