@@ -1,6 +1,8 @@
 # Last Mind Standing
 
-[GitHub repository](https://github.com/Vansh-2101/last-mind-standing) (private)
+[GitHub repository](https://github.com/Vansh-2101/last-mind-standing) · [Render health check](https://last-mind-standing.onrender.com/health)
+
+The deployed WebSocket endpoint is `wss://last-mind-standing.onrender.com/play`. A two-client smoke test received both answer acknowledgments and the first round results. The Vercel client deployment is pending.
 
 A daily knockout game for 100 seats. Solve arithmetic, complete a sequence, reason about truth-tellers and remember a disappearing number. Everyone sees the same question. After elimination you can follow the field to the last player.
 

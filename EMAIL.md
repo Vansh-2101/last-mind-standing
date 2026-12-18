@@ -14,4 +14,4 @@ Vansh
 
 ---
 
-Draft only. Add the live demo URL after deployment and make sure Mohan can access the private repository before sending.
+Draft only. Add the live Vercel demo URL after deployment. The code link points to the public repository.
